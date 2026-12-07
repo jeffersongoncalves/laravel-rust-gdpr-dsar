@@ -2,6 +2,10 @@
 
 # Laravel Rust GDPR DSAR
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-dsar?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-dsar/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-gdpr-dsar?style=flat-square)](LICENSE.md)
+
 GDPR data subject requests (Arts. 15 to 22) for [Laravel for Rust](https://laravel.com/rust): open a request, verify the requester, fulfil access and portability (a JSON export written to a disk, Arts. 15 and 20) and erasure (the privacy engine's anonymization, Art. 17) on their own, answer the other rights by hand, track the one-month deadline and its one-time two-month extension (Art. 12(3)) and list overdue requests. Exports and erasure run on [laravel-rust-privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy) over the models declared on [laravel-rust-gdpr](https://github.com/jeffersongoncalves/laravel-rust-gdpr).
 
 Rust port of [jeffersongoncalves/laravel-gdpr-dsar](https://github.com/jeffersongoncalves/laravel-gdpr-dsar).
