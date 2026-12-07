@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-gdpr-dsar"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "GDPR data subject requests (Arts. 15-22) for Laravel for Rust: open, verify, fulfil access/portability exports and erasure, one-month deadline with extension, overdue checks"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar"
+keywords = ["laravel", "gdpr", "dsar", "privacy", "data-subject"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust-gdpr = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
