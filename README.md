@@ -16,8 +16,8 @@ Rust port of [jeffersongoncalves/laravel-gdpr-dsar](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-gdpr = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr" }
-laravel-rust-gdpr-dsar = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar" }
+laravel-rust-gdpr = "0.1"
+laravel-rust-gdpr-dsar = "0.1"
 ```
 
 ```rust
